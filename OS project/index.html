@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced File Explorer (OS Project)</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <aside class="sidebar">
+        <h2>File Actions</h2>
+        
+        <div class="action-group">
+            <input type="text" id="fileName" placeholder="Name for New File/Folder" required>
+            <button onclick="createEntry()" class="create-btn">
+                <i class="material-icons">add</i> Create
+            </button>
+        </div>
+        
+        <button onclick="pasteItem()" class="nav-btn paste-btn">
+             <i class="material-icons">content_paste</i> Paste Selected Item
+        </button>
+
+        <button onclick="goBack()" class="nav-btn">
+            <i class="material-icons">arrow_back</i> Go Back
+        </button>
+        <button onclick="updateTableFromServer()" class="nav-btn refresh-btn">
+            <i class="material-icons">refresh</i> Refresh
+        </button>
+        
+        <div class="search-group">
+             <input id="searchBar" type="text" placeholder="Search files..." onkeyup="searchFiles()">
+             <i class="material-icons search-icon">search</i>
+        </div>
+        
+        <div id="status-box" class="status-box">
+             <h4>Operation Status</h4>
+             <div id="operation-status">Idle.</div>
+        </div>
+
+    </aside>
+    
+    <main class="main-content">
+        <h1>OS Mini File Explorer</h1>
+        <div id="breadcrumb" class="breadcrumb">/</div>
+        
+        <div class="file-view">
+            <table class="file-table">
+                <thead>
+                    <tr>
+                        <th class="name-col">Name</th>
+                        <th>Size</th>
+                        <th>Permissions</th>
+                        <th class="modified-col">Modified</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="fileTableBody">
+                    </tbody>
+            </table>
+        </div>
+    </main>
+</div>
+
+<div id="contextMenu" class="context-menu">
+    <p onclick="viewMetadata()"><i class="material-icons">info_outline</i> Details</p>
+    <p onclick="renameItem()"><i class="material-icons">edit</i> Rename</p>
+    <p onclick="deleteSelected()"><i class="material-icons">delete</i> Delete</p>
+    <hr>
+    <p onclick="startMoveCopy('copy')"><i class="material-icons">content_copy</i> Copy</p>
+    <p onclick="startMoveCopy('move')"><i class="material-icons">drive_file_move</i> Move</p>
+    <p onclick="pasteItem()"><i class="material-icons">content_paste</i> Paste</p>
+    <hr>
+    <p onclick="changePermissions()"><i class="material-icons">lock_open</i> Chmod</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

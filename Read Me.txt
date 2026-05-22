@@ -1,0 +1,77 @@
+OS Project
+
+This is a web-based Operating Systems project developed using Python (Flask) for the backend and HTML, CSS, and JavaScript for the frontend.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+📂 Project Structure
+
+app.py – Main Python file that starts the Flask server
+
+index.html – Frontend user interface
+
+style.css – Styling file
+
+script.js – Frontend logic
+
+Project/ – Folder containing sample files and documentation
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+🛠 Prerequisites
+
+Make sure the following are installed:
+
+Python 3.x (Add Python to PATH during installation)
+
+pip (comes with Python)
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+🚀 How to Run the Project
+--Step 1: Extract the Project
+
+Extract OS project.rar
+
+Open the extracted project folder
+
+
+--Step 2: Install Dependencies
+
+Open Command Prompt / Terminal and run:
+
+pip install flask flask-cors
+
+
+--Step 3: Configure Directory (Important)
+
+Open app.py and set the base directory path:
+
+BASE_DIR = r"D:\Your\Desired\Folder\Path"
+
+
+--Step 4: Run the Server
+
+Navigate to the project folder:
+
+cd path/to/OS_project
+
+
+Start the application:
+
+python app.py
+
+
+You should see:
+
+Running on http://127.0.0.1:5000/
+
+
+--Step 5: Open in Browser
+
+Open any browser and visit:
+
+http://localhost:5000
+
+
+The project will now run successfully.
